@@ -2,10 +2,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Run tests.test as module",
+            "name": "Run examples.linear_regression_example as module",
             "type": "debugpy",
             "request": "launch",
-            "module": "tests.test",
+            "module": "examples.linear_regression_example",
             "cwd": "${workspaceFolder}"
         }
     ]
